@@ -1,0 +1,437 @@
+{
+  "A": {
+    "FSC_0.143_F1_A": 7.61,
+    "FSC_0.5_F1_A": 11.09,
+    "FSC_0.143_F4_A": 7.51,
+    "FSC_0.5_F4_A": 10.18,
+    "FSC_0.143_F7_A": 7.51,
+    "FSC_0.5_F7_A": 10.5,
+    "FSC_0.143_F10_A": 7.66,
+    "FSC_0.5_F10_A": 10.93,
+    "atom_pc1_end_A": 10.123,
+    "cg80_pc2_end_A": 7.64,
+    "cg130_pc2_end_A": 10.002,
+    "residues": 6582,
+    "KPR_residues": 559,
+    "chain_MSD_rho": 0.8046,
+    "starting_PRE-NVT": 9,
+    "starting_POST-NVT": 1,
+    "frames_false_links": 10,
+    "frames_broken": [
+      "frame_05",
+      "frame_06"
+    ]
+  },
+  "B": {
+    "library": 4428,
+    "avgflow_matched": 3203,
+    "avgflow_other": 1225,
+    "rdkit_matched": 4329,
+    "rdkit_other": 99,
+    "inputs_1_r": 0.8995,
+    "engines_1_r": 0.9083,
+    "inputs_1_rho": 0.8744,
+    "engines_1_rho": 0.8853,
+    "inputs_1_n": 4329,
+    "engines_1_n": 287,
+    "inputs_2_r": 0.848,
+    "engines_2_r": 0.9139,
+    "inputs_2_rho": 0.8223,
+    "engines_2_rho": 0.9365,
+    "inputs_2_n": 4329,
+    "engines_2_n": 128
+  },
+  "interface": {
+    "DYNAMIC_PRIMARY_pass": 0,
+    "REF_pass": 1,
+    "CTRL_START_STATE_pass": 0,
+    "PR_polar_pct_min_max": [
+      44.46,
+      63.37
+    ],
+    "mean_all_P2_vs_P1_P3_pct": [
+      36.8,
+      38.4
+    ],
+    "backside_n_min_max": [
+      11,
+      27,
+      77
+    ],
+    "in_box_n_min_max": [
+      11,
+      0,
+      0
+    ],
+    "hit_ligand_n_min_max": [
+      5,
+      0,
+      0
+    ]
+  },
+  "frames": {
+    "6CM9_ref": [
+      "PASS"
+    ],
+    "frame_01": [
+      "G2_PR_BSA_low",
+      "G4_CA_Chiral",
+      "G4_EM_Fmax",
+      "G4_NonProCis",
+      "G5_KR_RF"
+    ],
+    "frame_02": [
+      "G4_CA_Chiral",
+      "G4_NonProCis"
+    ],
+    "frame_03": [
+      "G4_CA_Chiral",
+      "G4_EM_Fmax",
+      "G4_NonProCis"
+    ],
+    "frame_04": [
+      "G4_EM_Fmax",
+      "G4_NonProCis"
+    ],
+    "frame_05": [
+      "G1_RMSD",
+      "G2_KP_BSA_low",
+      "G2_PR_BSA_high",
+      "G4_CA_Chiral",
+      "G4_Clash",
+      "G4_NonProCis",
+      "G4_Rama",
+      "G4_RotOut",
+      "G5_PosRes"
+    ],
+    "frame_06": [
+      "G1_RMSD",
+      "G2_PR_BSA_high",
+      "G3_pep_CN",
+      "G4_CA_Chiral",
+      "G4_Clash",
+      "G4_EM_Fmax",
+      "G4_Inter2p5",
+      "G4_NonProCis",
+      "G4_Rama",
+      "G5_PR_RF",
+      "G5_PosRes"
+    ],
+    "frame_07": [
+      "G1_RMSD",
+      "G2_KP_BSA_low",
+      "G2_PR_BSA_high",
+      "G4_CA_Chiral",
+      "G4_Clash",
+      "G4_EM_Fmax",
+      "G4_Inter2p5",
+      "G4_NonProCis",
+      "G4_Rama",
+      "G5_KR_RF",
+      "G5_PR_RF",
+      "G5_PosRes"
+    ],
+    "frame_08": [
+      "G1_RMSD",
+      "G4_CA_Chiral",
+      "G4_Clash",
+      "G4_EM_Fmax",
+      "G4_Inter2p5",
+      "G4_NonProCis",
+      "G4_Rama",
+      "G5_PR_RF"
+    ],
+    "frame_09": [
+      "G1_RMSD",
+      "G4_Clash",
+      "G4_EM_Fmax",
+      "G4_Inter2p5",
+      "G4_NonProCis",
+      "G5_KR_RF",
+      "G7_StageMismatch"
+    ],
+    "frame_10": [
+      "G1_RMSD",
+      "G2_KP_BSA_low",
+      "G4_CA_Chiral",
+      "G4_EM_Fmax",
+      "G4_NonProCis"
+    ],
+    "frame_09_preNVT": [
+      "G1_RMSD",
+      "G4_Clash",
+      "G4_EM_Fmax",
+      "G4_Inter2p5",
+      "G4_NonProCis",
+      "G5_KR_RF"
+    ]
+  },
+  "overlap": {
+    "300_rig_6CM9_ref": [
+      19,
+      60
+    ],
+    "300_rig_frame_02": [
+      21,
+      59
+    ],
+    "300_rig_frame_03": [
+      33,
+      71
+    ],
+    "300_rig_frame_04": [
+      28,
+      66
+    ],
+    "300_flx_6CM9_ref": [
+      21,
+      51
+    ],
+    "300_flx_frame_02": [
+      29,
+      66
+    ],
+    "300_flx_frame_03": [
+      23,
+      60
+    ],
+    "300_flx_frame_04": [
+      24,
+      63
+    ],
+    "300_net_6CM9_ref": [
+      16,
+      48
+    ],
+    "300_net_frame_02": [
+      25,
+      57
+    ],
+    "300_net_frame_03": [
+      17,
+      50
+    ],
+    "300_net_frame_04": [
+      34,
+      76
+    ],
+    "284_rig_6CM9_ref": [
+      19,
+      60
+    ],
+    "284_rig_frame_02": [
+      21,
+      59
+    ],
+    "284_rig_frame_03": [
+      33,
+      71
+    ],
+    "284_rig_frame_04": [
+      28,
+      66
+    ],
+    "284_flx_6CM9_ref": [
+      21,
+      51
+    ],
+    "284_flx_frame_02": [
+      29,
+      66
+    ],
+    "284_flx_frame_03": [
+      23,
+      60
+    ],
+    "284_flx_frame_04": [
+      24,
+      63
+    ],
+    "284_net_6CM9_ref": [
+      17,
+      49
+    ],
+    "284_net_frame_02": [
+      25,
+      57
+    ],
+    "284_net_frame_03": [
+      17,
+      50
+    ],
+    "284_net_frame_04": [
+      34,
+      76
+    ]
+  },
+  "paired": {
+    "300_rig": [
+      19,
+      0.6226
+    ],
+    "300_flx": [
+      16,
+      0.6116
+    ],
+    "300_net": [
+      14,
+      0.5887
+    ],
+    "284_rig": [
+      19,
+      0.5671
+    ],
+    "284_flx": [
+      16,
+      0.5679
+    ],
+    "284_net": [
+      14,
+      0.5203
+    ],
+    "mixed_300": [
+      11,
+      0.5549
+    ],
+    "retained": [
+      "M005",
+      "M034",
+      "M071",
+      "M076",
+      "M096",
+      "M119",
+      "M125",
+      "M140",
+      "M167",
+      "M176",
+      "M243",
+      "M296"
+    ],
+    "selected_missing_pH": 15,
+    "selected_frame_changes": 5
+  },
+  "residuals": {
+    "rescore_missing_total": [
+      21,
+      21
+    ],
+    "legacy_pure": [
+      "0.2835",
+      0.2835,
+      1.0346
+    ],
+    "legacy_net": [
+      "0.4232",
+      0.4232,
+      72.2092
+    ],
+    "relaxed_pure": [
+      "0.16875",
+      0.1688,
+      0.7827
+    ],
+    "relaxed_net": [
+      "0.2605",
+      0.2605,
+      15.0832
+    ]
+  },
+  "geometry": {
+    "box2_negative_lt2": [
+      [
+        "6CM9_ref",
+        1.891
+      ],
+      [
+        "6CM9_ref",
+        1.99
+      ],
+      [
+        "frame_03",
+        1.896
+      ],
+      [
+        "frame_03",
+        1.903
+      ],
+      [
+        "frame_03",
+        1.986
+      ]
+    ],
+    "box2_nonprobe_n": 744,
+    "poses_model0": 66,
+    "overlay_model0": 50,
+    "hbond_counts": [
+      178,
+      32,
+      138,
+      30
+    ],
+    "S_left_A": 35.67,
+    "S_right_A": 32.53,
+    "J_left_A": 95.27,
+    "J_right_A": 106.43,
+    "overlay_lt2": [
+      [
+        "M005",
+        1.921
+      ],
+      [
+        "M140",
+        1.711
+      ],
+      [
+        "M278",
+        1.699
+      ],
+      [
+        "M310",
+        1.901
+      ]
+    ],
+    "overlay_lt3": [
+      [
+        "M005",
+        1.921
+      ],
+      [
+        "M034",
+        2.79
+      ],
+      [
+        "M090",
+        2.892
+      ],
+      [
+        "M102",
+        2.293
+      ],
+      [
+        "M140",
+        1.711
+      ],
+      [
+        "M148",
+        2.119
+      ],
+      [
+        "M278",
+        1.699
+      ],
+      [
+        "M296",
+        2.01
+      ],
+      [
+        "M310",
+        1.901
+      ]
+    ],
+    "M148_deltas_and_rmsd": [
+      0.0536,
+      1.388,
+      2.293
+    ]
+  }
+}
