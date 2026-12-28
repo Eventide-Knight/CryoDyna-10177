@@ -1,0 +1,160 @@
+{
+  "targets": {
+    "6CM9_ref": {
+      "stage": "EXPERIMENTAL_6CM9",
+      "atoms": 4556,
+      "input_sha256": "db45fc0ce7611a8b14373721d1c27f0e9f9a906c3dc1052a0eca569196afa37e",
+      "prepared_sha256": "1610b1c3fd461d816a7c47b0af82d23410d95842b06399bb39e9f96b3fcfc6b9"
+    },
+    "frame_01": {
+      "stage": "PRE-NVT",
+      "atoms": 9108,
+      "input_sha256": "5acfc3acfb5630c74d227a8e30013270d90bd861343f5878923334bb51dbf02e",
+      "prepared_sha256": "f6a9c18e5ad05f91aa9829355b8c5955fcdae1ff154ca66b6172a3a131cc5332",
+      "endpoint_sha256": "86f9b1d0ad9004004b7385835468ac164d875aa64f12e6deed419383f4f64db9"
+    },
+    "frame_02": {
+      "stage": "PRE-NVT",
+      "atoms": 9108,
+      "input_sha256": "7eaf4d9452b4e711dcc47624746a7629c754e56216844c62955e5ee5b38ab18e",
+      "prepared_sha256": "14bd0e01bf522c8edb7c199c3f4fe6e87ace502a0155707d558a0a9c15cc18c6",
+      "endpoint_sha256": "daacc66999305aceaab340f32602c129263c731d05a4850442723538a199a0c1"
+    },
+    "frame_03": {
+      "stage": "PRE-NVT",
+      "atoms": 9108,
+      "input_sha256": "a369828aa246c619ffa14c3986b036d967be7d50afdd7c3533bb34295edf4392",
+      "prepared_sha256": "41f5c22a591c9e56c4d44baecbe8181d82debe589c35bc5d20a3004f5504a4fd",
+      "endpoint_sha256": "94c61319533ca637520ffccce3c57230b01e74a37161666f7a17e29df10fe05e"
+    },
+    "frame_04": {
+      "stage": "PRE-NVT",
+      "atoms": 9108,
+      "input_sha256": "1ccd75b25dac2cdd4302c7c83c0b0bbb0a31899b5c3cfd4586389af0bf2c7c9e",
+      "prepared_sha256": "88155ddf4f4f11dbed5ade1025267cbbeba0f3d3c2d9450f261d3b36cefdd556",
+      "endpoint_sha256": "f7dd98bc2a90c90a2d1fa1cdf0ae6ac9324fdb2f2f1860b17ed741b808c14e8a"
+    },
+    "frame_05": {
+      "stage": "PRE-NVT",
+      "atoms": 9108,
+      "input_sha256": "1f3c5d3a6b5fad3fde38b018fc4921c0e908d0d5267bc8371eca66a5e2765c80",
+      "prepared_sha256": "8f43dfa19367e1b7139e88bd260bf0119640510f92d1dcaf7ffe1e20de062305",
+      "endpoint_sha256": "da61ce489ca97dde14b5fc31939f54de6a075dc39870dddded385ed2711e787c"
+    },
+    "frame_06": {
+      "stage": "PRE-NVT",
+      "atoms": 9111,
+      "input_sha256": "1d26431bc1d2b622f2dffc4e3bd17511d1089ee270083074560e2e8bca066472",
+      "prepared_sha256": "0cc581a958250ca3f4ebece7633db35781e8c4a10ce72506054068b6745a0fce",
+      "endpoint_sha256": "f35875d703563acbd08eae469089bd1b81ea515369bbdb62173622e4cac2c5b3"
+    },
+    "frame_07": {
+      "stage": "PRE-NVT",
+      "atoms": 9105,
+      "input_sha256": "8ffad582e4047352daef13ce7016684f9649c2342d110f1c71cfda7fd5794e74",
+      "prepared_sha256": "9ebd5d2c7a7cbee374db886e5851d3be2e63cf7bb4f7f1a66d50b4eab1c98fd6",
+      "endpoint_sha256": "c1535b595b6977b070289e415a957a1cdacd9e7a147f9ee5d0281ee5d6f4babf"
+    },
+    "frame_08": {
+      "stage": "PRE-NVT",
+      "atoms": 9105,
+      "input_sha256": "87888e8ff172c49dc8902020c7467cd56c9a698c018ba02388e9c5b2aa51ac34",
+      "prepared_sha256": "04ba65eef6d81fef6446f330821d498dd3108308f4a085dc7af160c61aa1f1b9",
+      "endpoint_sha256": "e8e20fd631b4c290f90f0397b810264c121e4784e978c0e69ae2d645e4b912ac"
+    },
+    "frame_09": {
+      "stage": "POST-NVT",
+      "atoms": 9105,
+      "input_sha256": "9e9c9b7590797c92eaed104e4641ad47fa670e31955bf6b22acbfad5e0ffe267",
+      "prepared_sha256": "53a5d0dd6e73928424aace33feb849f23764c9cce4305cbf86358ab86ec680ad",
+      "endpoint_sha256": "4ba8eb1758751130ced2dcdec9d1556aa8f02f89e018668e808232324b5d0258"
+    },
+    "frame_10": {
+      "stage": "PRE-NVT",
+      "atoms": 9105,
+      "input_sha256": "c437d5fcf183dd4b7e9281ad90357b7d1797313ee782c915bbbd46d6506a9763",
+      "prepared_sha256": "5ae939569f0f111fb3421bfd9363eaff3872ff327d84a83ef17e677e29dd0cca",
+      "endpoint_sha256": "d509a26bbb2f0cbf79589b428b69232a0112993ba1508630ae26b67749444813"
+    },
+    "frame_09_preNVT": {
+      "stage": "PRE-NVT",
+      "atoms": 9105,
+      "input_sha256": "3514c5e374399bcfe544632d0871d23736bc1fd21a1bc915f61beb1a53133403",
+      "prepared_sha256": "bd0b520494bc22681cbe56d1ba697c77a8abfbf4354b22a6339e75b97f9e8a9e",
+      "endpoint_sha256": "11570354c5e3a48d31c710bf036d682c759f659b15b7c901b2c0febdecc635c1"
+    }
+  },
+  "parameters": {
+    "em_final.mdp": "e4186bd63d1e14a2211414c5ca1292ecaa78f74178c08fe3caf0a835b056ca08",
+    "em_repair.mdp": "c61381e486c6f389ebbd702a166b530d61ae1f4b0633a08575472d7a7c6b3c21",
+    "em_solv.mdp": "f32dbf5eeab801400c6a7d11d2700990660db692f3cefdd191ea5cd116ce2250",
+    "ions.mdp": "a78cdeaf55cae86be2ceb7a7d0cbc319fab0327ad2e6af997c60991287962be5",
+    "npt.mdp": "ea985395e95a072543c86d00a252494adeb28fbd3c087b0215c58ad38c681bd8",
+    "nvt.mdp": "8b0589fb9cdb666c440cb56897bce99a8d280ddebf0ad5fa670b623d74a95222"
+  },
+  "forcefield": {
+    "aminoacids.arn": "3f932f441307ef90c024c50e80d1c3afa786c37b5f1a19c6ecf3e5ff30199a9b",
+    "aminoacids.c.tdb": "ea974f0e0a4a36e00ec1e17de64ea79d8a5141c1a3018389de784080c50cb3a9",
+    "aminoacids.hdb": "7ee8f9e57203bf64bb725ee2cdfb682c861c3abd4fa69b1a79d3f493152e16ea",
+    "aminoacids.n.tdb": "cdb48a74e42be10cd0799d20b3e74dc08af3c1e8b22c03a71ec3c86a069f4874",
+    "aminoacids.r2b": "bc4b097ec6c661b148e062fd943908a904d0c506b977712767854f32cb8aafa0",
+    "aminoacids.rtp": "b531582d3c42ca1a8a60e6bac37c36d02173fb0a73e13aaa590f2fc01d7e18ed",
+    "atomtypes.atp": "a98064cefa4e65ffb51b9026669a3b871165905fe28bbc9be657209575724e1f",
+    "carb.c.tdb": "019e0d17cc2fda7e7e99dd1ea789a52d7b03f44548885f5aea823b1f772a3d65",
+    "carb.hdb": "f99c873771d24c210ec6594947d8f8637f636c3c59df7bd9ad3b2e89482b70a1",
+    "carb.n.tdb": "cd168603e31ee946a76da95f9b2f4d8417d455916705b9e9827398e46332cae9",
+    "carb.r2b": "be54f62ef746a4b4c0574a9cd2dcbe3dc52733a709ecb984b7e8601adef4a029",
+    "carb.rtp": "02cdf0f059912507142257f345496c2768a24aade18ab4c20039b0df9dde8997",
+    "cgenff.c.tdb": "7edf2ee82a236b68291ff3ecff7b9138887a165fab30919d07dd1684caeb5703",
+    "cgenff.hdb": "8c7cb8ebbbe00ee3d1c534b1df60b1ec3c6846fd7fb054544cf52f19129748f9",
+    "cgenff.n.tdb": "8c2b401a5509a8f88c04400dcb41e90aaa46f66dd8c6a7c9309dd5a2082cbe91",
+    "cgenff.r2b": "eb291d9fc1d176b7ec0458d5cbc274c8868bfbbc8bf17e56636d1cfd7f4bf2ea",
+    "cgenff.rtp": "d124c941d4d0c1259d7950b2ca612a221cdaa7953c82ab39bc6c30c878b58131",
+    "cmap.itp": "73a4704f1763d0bf371195e63639256b10d24820b46f2830bcedec8a471f43ed",
+    "ethers.c.tdb": "615bdd063f3d9c9cad5af339ecd746a99d68e4d967032e5342a4aaa82f834ddd",
+    "ethers.hdb": "1d580b9da19fdb6189eff3451114e2b4238aa3ad86cc7e5cd80f16e12d1af2db",
+    "ethers.n.tdb": "1762f9f13748f1d7744f82f5f328d187c37cbd2f5815513ade194c83d94144c3",
+    "ethers.r2b": "2e5f000db8967f37cc169e9d06e4376bdbb62217dba7163d7011b33473185f64",
+    "ethers.rtp": "d0db78429d2d6adb842cafea529b34bd3abb33f5a482910946dcab1dccee2c9e",
+    "ffbonded.itp": "a13a12e0507a808a9e30d2f357f3f1983c2b9923b1ae040074a59a01b576e8a7",
+    "ffmissingdihedrals.itp": "59d3bc8e90b6878dffbd42682f830e6a378641d3f9724555d830cdac478935eb",
+    "ffnonbonded.itp": "55b5368c8abfc3725324309c20bd6aaf4476fc1e8878468d7c7eede823c78142",
+    "forcefield.itp": "27ac357ff91c40bddf5bab5aa63017072ab998779283c0c38e3126620aef3641",
+    "ions.itp": "b5fda5a800beee3ececc08977a5ed411533b8d451575b40115a516ba29cf729b",
+    "lipid.c.tdb": "954b8437d1605ad6a369c3de4c40c60de688391ae808d9b58040cfe005d8763b",
+    "lipid.hdb": "493876748365c5e1d123e3e54bb233a2bce3f1a74bbd631ccf01ad6295cda419",
+    "lipid.n.tdb": "fc967547e13237930af0e8ed5be0feb87b3d80069dd656f279428f647fb81b92",
+    "lipid.r2b": "71323218991268c0cbed0b845f2fba8e1c479d5a617f88d59b5ef11707061a42",
+    "lipid.rtp": "01356d12155069b928af449cbaec018f9b8b6bd71cdc7f0e34b87d5b49e57a92",
+    "metals.c.tdb": "1b4e6c50bccc49518c555a747ba59ed0334d0b32729b6c3ba349226770866818",
+    "metals.hdb": "4e74e0e41d7c19e3c3f4fe90c2fd8cf7f07733cdf2d2d2f4211ea1dbe8f02e85",
+    "metals.n.tdb": "c026e3f77cee086b6da9916317d142b3ff14288433a5a8a4e6463a4badfbbd14",
+    "metals.r2b": "7e2fe8c60f3fec52431340ed369a8043b557b1ad1c127d31c8448111bd5ca7f4",
+    "metals.rtp": "1bcce3ce4818aca86778d040abaf247b135d925f943d52b6791b3b34b853223e",
+    "na.c.tdb": "1acc667c0a6831b3d4ac0a9c8dc4260763aa7ac7e2d164f53592404361882360",
+    "na.hdb": "1b7641339040dd482c471473cbc2eb5217f83d0e8baad471f91b89717e8117db",
+    "na.n.tdb": "7d83e403eb46bc9d121015e59de24b6e819b9409bf52911128c2202ece1126ea",
+    "na.r2b": "1fbe0481b9a1723e0bc1401368745fc8e61d2b593d002b87c88007e2e970a8a8",
+    "na.rtp": "091f06a6f1cd6272563534befd38d8a5c8fad2142fefcbff46ec736bed2f7d01",
+    "nbfix.itp": "753ca5dcbb9dc8521004af28d2d294a58714c99f3670f3511244fb644029e651",
+    "silicates.c.tdb": "dc4263046ef3826b69ff73bb0cb74f50d2d3456a520e64e482ab69cd338cd3dd",
+    "silicates.hdb": "27328c9e721b2e31fc173a156a189d4a7ebaa2525838293f180958bf43d41a88",
+    "silicates.n.tdb": "2e45273d7942f2a887b52df8f7d7ae07116602fa184f798b1fee93d5b1bef708",
+    "silicates.r2b": "9d6acda7dafac218ea7dbe1d62790dabaf8c5e6d8789a0bbd53e5300230b0ced",
+    "silicates.rtp": "492049cfeb548991bc504f72a2437a7559a2c4acc4244f231bc4d367fc3378dd",
+    "solvent.c.tdb": "5c55079c56f983f30387726be8f162c80f6117ecaec91a2eb123a25f83c6c95e",
+    "solvent.hdb": "526673ba27afeaf83cfb4e79dd119eea5aa44559f0925a54300bb9a435e4b353",
+    "solvent.n.tdb": "9dd2ab9e73ff916ed016292a7e7316647115675d1d6dd0243f96ee499f4bc4c9",
+    "solvent.r2b": "99070b39d38c1a6d2f0e342c60e247a3bbe77f0425da29cb65d0b505dbdc2eed",
+    "solvent.rtp": "385ab5b3c0efecc037cc73bacb05bebf4bcceab9a09b171953862fb8d3d2ed99",
+    "spc.itp": "bd22f1fd3978ec2d11390fbe8223e9ce1db97021688b1bb1b4d61010c379a552",
+    "spce.itp": "c755bb0ba4b6ca2cb819e2e8bcc0186803d69a2b4016b6b3a5d8e243d2c2133c",
+    "tip3p.itp": "03edae6a67887742ecc52f48098508c0d86e2f268d2ad5115282eea595d4bf9d",
+    "tip3p_original.itp": "5dd59cd2fd5a1f2c0eda29cba6f99d9ae6e9adf2eeee339a3e724d80820f7de0",
+    "tip4p.itp": "dcb5363aca163b8dcc9e69d5cadda0d3708ebcd2ba0157499da2189aec0732ba",
+    "tip4pew.itp": "ddcee3159205bece3ec89bc835a996bb80f71119f66b7625b2d3a1086c1e5aec",
+    "tip5p.itp": "3b76799ed03c49b823a45d3f844184eb9985b1698bdc9b642fe334168a2f8854",
+    "watermodels.dat": "8d5b840c7516ff42f8849a9f83e0c2f8315ebc3602e9fdd41dd8ec6e6306e89c"
+  },
+  "measurements_sha256": "aa0b0f571d69ab5220e225a79f92a00808bad46c1e6d3c24a829b2cc6a6b8d4f"
+}

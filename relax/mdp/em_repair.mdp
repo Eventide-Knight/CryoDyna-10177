@@ -1,0 +1,17 @@
+define                   = -DPOSRES_REPAIR
+integrator               = steep
+nsteps                   = 2500
+emtol                    = 250.0
+emstep                   = 0.005
+cutoff-scheme            = Verlet
+pbc                      = xyz
+rlist                    = 1.2
+coulombtype              = Reaction-Field
+rcoulomb                 = 1.2
+epsilon_r                = 4.0
+epsilon_rf               = 78.5
+vdwtype                  = Cut-off
+vdw-modifier             = Force-switch
+rvdw-switch              = 1.0
+rvdw                     = 1.2
+DispCorr                 = no
