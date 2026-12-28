@@ -1,0 +1,16 @@
+define                   = -DPOSRES_BB
+integrator               = steep
+nsteps                   = 4000
+emtol                    = 200.0
+emstep                   = 0.005
+cutoff-scheme            = Verlet
+pbc                      = xyz
+rlist                    = 1.2
+coulombtype              = PME
+rcoulomb                 = 1.2
+fourierspacing           = 0.14
+vdwtype                  = Cut-off
+vdw-modifier             = Force-switch
+rvdw-switch              = 1.0
+rvdw                     = 1.2
+DispCorr                 = no
