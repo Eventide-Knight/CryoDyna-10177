@@ -1,0 +1,6 @@
+name: cryodyna_5090
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - dssp
