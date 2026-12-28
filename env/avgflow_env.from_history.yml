@@ -1,0 +1,12 @@
+name: avgflow_env
+channels:
+  - defaults
+dependencies:
+  - scipy
+  - rdkit
+  - python=3.11
+  - pyyaml
+  - tqdm
+  - pip
+  - numpy=1.26.4
+  - pandas

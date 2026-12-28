@@ -1,0 +1,11 @@
+name: unidock_env
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - scipy
+  - pandas
+  - unidock
+  - openbabel
+  - matplotlib
+  - rdkit
